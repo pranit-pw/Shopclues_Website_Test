@@ -1,0 +1,7 @@
+utils\Utility.class
+websitePages\Cart.class
+websitePages\ProductPage.class
+websitePages\HomePage.class
+websitePages\LogInPage.class
+websitePages\RegistrationPage.class
+browsersSetup\Base.class

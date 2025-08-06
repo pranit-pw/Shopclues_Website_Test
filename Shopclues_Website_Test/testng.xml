@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Shopclues_Website_Test_Suite" thread-count="4">
+  <test name="ChromeTest.LogInFunction" thread-count="1">
+   <parameter name="browser" value="Chrome"/>
+    <classes>
+      <class name="testScenarios.VerifyLogInFunction"/>
+    </classes>  
+  </test>
+  <test name="ChromeTest.RegistrationFunction" thread-count="1">
+   <parameter name="browser" value="Chrome"/>
+    <classes>
+      <class name="testScenarios.VerifyRegistrationFunction"/>
+    </classes>
+  </test>
+  <test name="ChromeTest.SearchFunction" thread-count="1">
+   <parameter name="browser" value="Chrome"/>
+    <classes>
+      <class name="testScenarios.VerifySearchFunction"/>
+    </classes>
+  </test>
+  <test name="ChromeTest.CartFunction" thread-count="1">
+   <parameter name="browser" value="Chrome"/>
+    <classes>
+      <class name="testScenarios.VerifyCartFunction"/>
+    </classes>
+  </test>
+  <test name="EdgeTest.LogInFunction" thread-count="1">
+   <parameter name="browser" value="Edge"/>
+    <classes>
+      <class name="testScenarios.VerifyLogInFunction"/>
+    </classes>  
+  </test>
+  <test name="EdgeTest.RegistrationFunction" thread-count="1">
+   <parameter name="browser" value="Edge"/>
+    <classes>
+      <class name="testScenarios.VerifyRegistrationFunction"/>
+    </classes>
+  </test>
+  <test name="EdgeTest.SearchFunction" thread-count="1">
+   <parameter name="browser" value="Edge"/>
+    <classes>
+      <class name="testScenarios.VerifySearchFunction"/>
+    </classes>
+  </test>
+  <test name="EdgeTest.CartFunction" thread-count="1">
+   <parameter name="browser" value="Edge"/>
+    <classes>
+      <class name="testScenarios.VerifyCartFunction"/>
+    </classes>
+  </test>
+</suite> <!-- Shopclues_Website_Test_Suite -->

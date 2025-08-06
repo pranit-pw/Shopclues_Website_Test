@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="4" name="Failed suite [Shopclues_Website_Test_Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="4" name="ChromeTest.RegistrationFunction(failed)">
+    <parameter name="browser" value="Chrome"/>
+    <classes>
+      <class name="testScenarios.VerifyRegistrationFunction">
+        <methods>
+          <include name="verifyErrorMessagesForIncompleteOrInvalidRegistrationDetails"/>
+          <include name="openWebBeowser"/>
+          <include name="clearPomObject"/>
+          <include name="tearDown"/>
+          <include name="createPomObject"/>
+          <include name="launchWebApplication"/>
+        </methods>
+      </class> <!-- testScenarios.VerifyRegistrationFunction -->
+    </classes>
+  </test> <!-- ChromeTest.RegistrationFunction(failed) -->
+  <test thread-count="4" name="EdgeTest.LogInFunction(failed)">
+    <parameter name="browser" value="Edge"/>
+    <classes>
+      <class name="testScenarios.VerifyLogInFunction">
+        <methods>
+          <include name="verifyLogInWithInvalidPassword"/>
+          <include name="launchWebApplication"/>
+          <include name="openWebBrowser"/>
+          <include name="createPomObject"/>
+          <include name="clearPomObject"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- testScenarios.VerifyLogInFunction -->
+    </classes>
+  </test> <!-- EdgeTest.LogInFunction(failed) -->
+</suite> <!-- Failed suite [Shopclues_Website_Test_Suite] -->

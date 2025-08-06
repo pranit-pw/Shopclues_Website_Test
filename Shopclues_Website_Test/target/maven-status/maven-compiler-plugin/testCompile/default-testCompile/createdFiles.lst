@@ -1,0 +1,4 @@
+testScenarios\VerifyCartFunction.class
+testScenarios\VerifyLogInFunction.class
+testScenarios\VerifyRegistrationFunction.class
+testScenarios\VerifySearchFunction.class
